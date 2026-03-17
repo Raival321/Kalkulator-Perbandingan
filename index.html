@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Perbadingan</title>
+    <style>
+       body{
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: aliceblue;
+        text-align: center;
+        padding: 55px;
+       }
+       
+       .container{
+        background-color: white;
+        padding: 20px;
+        border-radius: 10px;
+        width: 400px;
+        margin: auto;
+        box-shadow: 0 0 10px rgba(0,0,0,0.2);
+       }
+
+       input{
+            width: 100px;
+            padding: 10px;
+            margin: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            text-align: center;
+       }
+
+       button{
+        padding: 10px 20px;
+        background-color: #007bff;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+       }
+
+       button:hover{
+        background-color: #007bff;
+       }
+
+       .hasil{
+        margin-top: 20px;
+        font-size: 18px;
+        text-align: left;
+       }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Kalkulator Perbandingan</h2>
+
+        <input type="number" id="a" placeholder="masukkan bilangan pertama">
+        <input type="number" id="b" placeholder="masukkan bilangan kedua">
+        
+        <br>
+
+        <button onclick="
+        a = document.getElementById('a').value;
+        b = document.getElementById('b').value;
+
+        document.getElementById('hasil').innerHTML =
+        a + '<' + b + ' = ' + (a < b) + '<br>' +
+        a + '>' + b + ' = ' + (a > b) + '<br>' +
+        a + '<=' + b + ' = ' + (a <= b) + '<br>' +
+        a + '>=' + b + ' = ' + (a >= b) + '<br>' +
+        a + '==' + b + ' = ' + (a == b) + '<br>' +
+        a + '!=' + b + ' = ' + (a != b);
+        ">
+        Hitung Perbandingan
+        </button>
+
+        <div id ="hasil"></div>
+    </div>
+</body>
+</html>
